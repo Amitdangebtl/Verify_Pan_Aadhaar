@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "KycController",
+    "Method": "Validate",
+    "RelativePath": "api/Kyc/validate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Verify_Pan_Aadhaar.Models.VerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
